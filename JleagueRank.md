@@ -1,6 +1,6 @@
 # 完成イメージ
 
-![image](https://github.com/user-attachments/assets/e9b31e67-3080-426c-b694-979562388fd6)
+![image](https://github.com/user-attachments/assets/7f3dc010-d9a0-4034-bce5-15bfa84bdc1e)
 
 
 
