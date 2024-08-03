@@ -1,4 +1,4 @@
-# 完成イメージ
+# 実際の画面
 
 ### 順位表ページ
 ![image](https://github.com/user-attachments/assets/55985dd7-14be-41ac-b11c-653c0eceb703)
