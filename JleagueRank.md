@@ -1,8 +1,6 @@
 # 完成イメージ
 
-![image](https://github.com/user-attachments/assets/7f3dc010-d9a0-4034-bce5-15bfa84bdc1e)
-
-
+![image](https://github.com/user-attachments/assets/55985dd7-14be-41ac-b11c-653c0eceb703)
 
 # 画面遷移図
 
