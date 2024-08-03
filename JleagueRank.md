@@ -10,10 +10,12 @@
 
 # テーブル定義書
 
-![image](https://github.com/user-attachments/assets/79cebf8b-7366-48d4-872f-11677c74a590)
+![image](https://github.com/user-attachments/assets/43d1251b-2edb-4109-8fd3-4a2db2d9e482)
+
 
 # データモデル
 
 外部キーの参照イメージ
 
-![image](https://github.com/user-attachments/assets/e81c81d2-b23f-4f5a-932f-afa4abee5c25)
+![image](https://github.com/user-attachments/assets/ae149343-4bda-4e91-bdea-15719805a932)
+
